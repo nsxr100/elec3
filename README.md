@@ -1,6 +1,6 @@
 # Adam - ELEC 3 - Node.js
 
-Full name: Adam [ADD YOUR FULL NAME]  
+Full name: Kyerbie Adam Bautista 
 Section: IV-BSIT C
 
 Simple AI-assisted study examples. Review and personalize before submission.
