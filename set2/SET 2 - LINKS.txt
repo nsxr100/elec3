@@ -2,4 +2,4 @@ Full name: Kyerbie Adam Bautista
 Section: IV-BSIT C
 Course: ELEC 3 - Node.js
 Repository: https://github.com/nsxr100/elec3
-Merged PR: Pending creation
+Merged PR: https://github.com/nsxr100/elec3/pull/2
