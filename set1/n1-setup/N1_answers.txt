@@ -1,0 +1,25 @@
+Adam [ADD YOUR FULL NAME] | IV-BSIT C
+
+name
+This is the npm project identifier. adam-n1-practice identifies this example.
+
+version
+This is the project release number. The starting release is 1.0.0.
+
+description
+This briefly describes what the project does. This project is a small picocolors demonstration.
+
+main
+This points to the package entry file when another project loads the package. Here that file is index.js.
+
+scripts
+These are shortcuts for commands. npm start runs node index.js, while npm run format runs the formatter.
+
+dependencies
+These packages are needed by the running program. picocolors belongs here because it adds simple colors to the greeting.
+
+devDependencies
+These packages help while developing. Prettier formats the source file but is not required by the greeting program.
+
+node_modules
+This directory contains downloaded packages and their dependencies. It is not submitted because npm ci can restore the locked packages from package.json and package-lock.json. Excluding it keeps the repository smaller and avoids sharing generated installation files.

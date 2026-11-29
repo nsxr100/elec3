@@ -1,0 +1,4 @@
+Adam [ADD YOUR FULL NAME] | IV-BSIT C
+
+Middleware
+Middleware runs before the final route handles a request. Adam's logger prints the current ISO date, HTTP method and URL. It then calls next() to continue. The next function sets the response Content-Type to application/json. That function also calls next() so the route can run. The students route then selects the operation and sends JSON. Keeping these steps outside the routes avoids repeating the same setup.

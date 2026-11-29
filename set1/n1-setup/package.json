@@ -1,0 +1,20 @@
+{
+  "name": "adam-n1-practice",
+  "version": "1.0.0",
+  "description": "Adam ELEC 3: simple npm picocolors example",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "format": "prettier --write index.js"
+  },
+  "keywords": [],
+  "author": "Adam [ADD YOUR FULL NAME]",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
